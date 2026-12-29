@@ -1,0 +1,23 @@
+[
+  {"setjmp": "00302CE0", "longjmp": "00302E04"},
+  {"function": "002CEDB8", "after": "", "call": "nobk_afrika_script_error"},
+  {"function": "002CED28", "after": "NOBK_SETJMP(", "call": "nobk_afrika_script_test"},
+  {"function": "001C7E90", "after": "func_00314688(ctx);", "call": "nobk_afrika_projection"},
+  {"function": "001C6DA8", "after": "func_00314688(ctx);", "call": "nobk_afrika_projection"},
+  {"function": "001C6F00", "after": "func_00314688(ctx);", "call": "nobk_afrika_projection"},
+  {"function": "00207038", "after": "", "call": "nobk_afrika_batch"},
+  {"function": "001F7408", "after": "", "call": "nobk_afrika_shader_number"},
+  {"function": "001F6B20", "after": "", "call": "nobk_afrika_shader_numbers"},
+  {"function": "0015F000", "after": "", "call": "nobk_afrika_shared_number"},
+  {"function": "0027A1F8", "after": "", "call": "nobk_afrika_geometry_spus"},
+  {"function": "0014DCF8", "after": "loc_0014DD94:", "call": "nobk_afrika_focus"},
+  {"function": ["00228074", "0020CA30", "00225C64"], "after": "", "call": "nobk_ppu_matrix_vector", "return": true},
+  {"function": "0020CBAC", "after": "", "call": "nobk_ppu_matrix_matrix", "return": true},
+  {"function": "003364E0", "after": "", "call": "nobk_ppu_matrix_product", "return": true},
+  {"function": "0028FE58", "after": "", "call": "nobk_afrika_geometry_wait", "return": true},
+  {"function": "00282F9C", "after": "", "call": "nobk_afrika_mesh_a", "if": true},
+  {"function": "002854C0", "after": "", "call": "nobk_afrika_mesh_b", "if": true},
+  {"function": "0027CA3C", "after": "", "call": "nobk_afrika_geometry_output"},
+  {"function": ["00340FC8", "0020C5E8", "00227E14", "0033ED24", "0033FCC0"], "after": "", "call": "nobk_ppu_vector_copy", "return": true},
+  {"function": ["0020C684", "00227F50"], "after": "", "call": "nobk_ppu_matrix_copy", "return": true}
+]

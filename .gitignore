@@ -1,0 +1,13 @@
+# Never in git: the game's files and anything made from them, builds, other people's SDKs, logs
+/game/
+/build/
+/_sdk/
+/tools/ffmpeg/
+/userdata/
+__pycache__/
+*.iso
+*.dkey
+*.elf
+*.ELF
+*.pdb
+*.log
