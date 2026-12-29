@@ -7,7 +7,8 @@ Afrika, the 2008 photo safari for PlayStation 3, running natively on Windows. Th
 
 ## Play it
 
-**Download the ready build under [Releases](https://github.com/ChunchunQ/afrika-pc/releases)** (Windows 10 / 11). It is the complete port, with
+**Download the ready build under [Releases](https://github.com/ChunchunQ/afrika-pc/releases)** (Windows 10 / 11), the same
+file as on [the game's page](https://nobkonline.com/afrika/how-to-play/). It is the complete port, with
 everything from [NOBK Online](https://nobkonline.com/): sign-in, the World Gallery in place of the one Sony closed, friends, achievements,
 the settings panel (F1), Turkish texts and automatic updates.
 
