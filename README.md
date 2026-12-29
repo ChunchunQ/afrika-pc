@@ -7,7 +7,9 @@ Afrika, the 2008 photo safari for PlayStation 3, running natively on Windows. Th
 
 ## Play it
 
-**Download the ready build under [Releases](https://github.com/ChunchunQ/afrika-pc/releases)** (Windows 10 / 11).
+**Download the ready build under [Releases](https://github.com/ChunchunQ/afrika-pc/releases)** (Windows 10 / 11). It is the full game with
+everything from [NOBK Online](https://nobkonline.com/): sign-in, the World Gallery in place of the one Sony closed, friends, achievements on your
+profile, the settings panel (F1), Turkish texts and automatic updates.
 
 **You need your own Afrika disc for PlayStation 3, US version (BLUS-30399)**, as an image with the key file your dump tool wrote beside it.
 This project contains no game files and no console keys. Please do not ask for them here.
@@ -18,8 +20,8 @@ This project contains no game files and no console keys. Please do not ask for t
 
 An 8-core processor is recommended for 60 frames per second in the savanna; 3x and 4x resolution want a graphics card with 8 GB or more.
 
-The ready build also has the settings panel (F1), the World Gallery on [NOBK Online](https://nobkonline.com/) in place of the one Sony closed,
-Turkish texts and automatic updates. **This repository is the port without those parts**; what you build from it runs offline.
+The source here leaves out the code that signs in and talks to NOBK Online's servers, for the safety of the players' accounts. What you build
+from it yourself plays offline; for the online features use the build under Releases.
 
 ## What it does
 
