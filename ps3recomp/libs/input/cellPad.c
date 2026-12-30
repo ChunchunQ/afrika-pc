@@ -1212,6 +1212,7 @@ int cellPad_preview(u16* buttons)
 
 /* cellPad_host_read / cellPad_host_mute (cellPad.h) */
 static PadHostState s_host_raw[PAD_MAX_HOST_PORTS];
+int g_pad_half_press;             /* the port's keyboard: what is pressed counts as half down (PRESS words 90) */
 static volatile int s_host_muted;
 static u16 s_host_held[PAD_MAX_HOST_PORTS];   /* down when the menu closed: hidden until let go */
 
@@ -1743,6 +1744,9 @@ skip_inject: ;
         for (unsigned k = 0; k < sizeof pm / sizeof pm[0]; k++)
             if ((data->button[pm[k].word] & pm[k].bit) && data->button[pm[k].off] < 255)
                 data->button[pm[k].off] = 255;
+        if (g_pad_half_press)                                    /* a key that stands for a button half down */
+            for (unsigned k = 0; k < sizeof pm / sizeof pm[0]; k++)
+                if (data->button[pm[k].off]) data->button[pm[k].off] = 90;
     }
 
     /* Sensor data (only meaningful if SENSOR_ON) */

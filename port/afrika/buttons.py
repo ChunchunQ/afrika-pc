@@ -71,10 +71,10 @@ def xbox(c):
         else: c.rectangle(x - 5, y - 5, 7, 6); c.stroke(); c.rectangle(x - 1.5, y - 1.5, 7, 6); c.set_source_rgb(.15, .15, .15); c.fill_preserve(); c.set_source_rgb(1, 1, 1); c.stroke()
 
 
-def keyboard(c):                                          # as cellPad's keys: Z X S A, arrows, Q 1 W 2, Tab Enter
-    for i, s in enumerate("XZSA"): key(c, i * S, 0, s)
+def keyboard(c):                                          # the keys of look.cpp
+    for i, s in enumerate("QEFR"): key(c, i * S, 0, s)
     for i, d in enumerate("udlr"): key(c, i * S, S, ""); arrow(c, i * S + 16, S + 16, d, 6, (.08, .08, .08))
-    for i, s in enumerate("Q1W2"): key(c, i * S, 2 * S, s)
+    for i, s in enumerate("Z1C2"): key(c, i * S, 2 * S, s)
     key(c, 0, 3 * S, "Tab", 11, 28); key(c, S, 3 * S, "", 11, 28)
     x, y = S + 16, 3 * S + 16                             # Enter: the bent arrow
     c.set_source_rgb(.08, .08, .08); c.set_line_width(2); c.move_to(x + 7, y - 6); c.line_to(x + 7, y + 1); c.line_to(x - 3, y + 1); c.stroke(); arrow(c, x - 5, y + 1, "l", 4.2, (.08, .08, .08))

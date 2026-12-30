@@ -20,6 +20,7 @@
 
 #include "libs/input/cellPad.h"
 #include "buttons_art.h"
+#include "prompts.hpp"
 #include "dxt5.hpp"
 
 extern "C" unsigned char *vm_base;
@@ -166,6 +167,7 @@ void watch() {
     int now = -1, again = 0;
     for (;; Sleep(400)) {
         const int k = which();
+        prompts::show(kind());
         if (g_new.exchange(false)) again = 12;             // it goes from the reader's buffer to its place a little later
         if (k == now && !again) continue;
         std::lock_guard<std::mutex> l(g_mutex);

@@ -16,6 +16,7 @@
 #include "port_extension.h"
 #include "ppu_recomp.h"
 #include "buttons.hpp"
+#include "look.hpp"
 #include "photographs.hpp"
 
 extern "C" {
@@ -85,6 +86,11 @@ void prepare(const char *) {
          [](const std::string &v) { g_frame_clock_hz = std::atoi(v.c_str()); }, nullptr, false},
         {"button_pictures", 1, "", "Button pictures", "What the game shows for its buttons. Auto: what you play with.",
          {{"auto", "Auto"}, {"xbox", "Xbox"}, {"playstation", "PlayStation"}, {"keyboard", "Keyboard"}}, "auto", [](const std::string &v) { afrika::buttons::set(v); }, nullptr, false},
+        {"mouse_speed", 1, "MOUSE", "Mouse speed", "How far the view turns with the mouse, through the camera too.",
+         {{"25", "25%"}, {"50", "50%"}, {"75", "75%"}, {"100", "100%"}, {"125", "125%"}, {"150", "150%"}, {"200", "200%"}, {"300", "300%"}}, "100",
+         [](const std::string &v) { afrika::look::speed(std::atoi(v.c_str())); }, nullptr, false},
+        {"mouse_invert", 1, "", "Mouse up / down", "Turns the mouse's up and down round.", {{"0", "Normal"}, {"1", "Inverted"}}, "0",
+         [](const std::string &v) { afrika::look::upside_down(v == "1"); }, nullptr, false},
         {"fov", 2, "THE GAME", "Field of view", "More of the savanna in the picture. The camera's own zoom and the tent stay as they are.",
          {{"100", "As made"}, {"110", "+10%"}, {"120", "+20%"}, {"130", "+30%"}, {"140", "+40%"}}, "100",
          [](const std::string &v) { g_wider = float(std::atoi(v.c_str())) / 100.0f; }, nullptr, false},
@@ -109,6 +115,7 @@ void prepare(const char *) {
          {{"0", "Off"}, {"0.5", "Light"}, {"1", "As made"}}, "1", [](const std::string &v) { g_blur = float(std::atof(v.c_str())); }, nullptr, false},
     });
     afrika::photographs::start(std::string(dir && *dir ? dir : "userdata"));
+    afrika::look::start();
     nobk::settings::write();
 }
 

@@ -1,6 +1,7 @@
 # The port's own part of the exe: -DPORT_EXTENSIONS=<this file> (tools/prepare.py)
 set(P "${CMAKE_CURRENT_LIST_DIR}")
 set(S "${P}/afrika/afrika.cpp" "${P}/afrika/meshes.cpp" "${P}/afrika/photographs.cpp" "${P}/afrika/buttons.cpp"
+      "${P}/afrika/look.cpp" "${P}/afrika/prompts.cpp" "${P}/input/kbm.cpp"
       "${P}/offline/offline.cpp" "${P}/offline/crash.cpp" "${P}/offline/cpu_check.cpp" "${P}/offline/guest_jump.cpp" "${P}/offline/ppu_math.cpp")
 target_sources(${PORT_TARGET} PRIVATE ${S})
 target_include_directories(${PORT_TARGET} PRIVATE "${PS3RECOMP_DIR}")

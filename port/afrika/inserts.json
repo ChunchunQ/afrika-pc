@@ -19,5 +19,11 @@
   {"function": "002854C0", "after": "", "call": "nobk_afrika_mesh_b", "if": true},
   {"function": "0027CA3C", "after": "", "call": "nobk_afrika_geometry_output"},
   {"function": ["00340FC8", "0020C5E8", "00227E14", "0033ED24", "0033FCC0"], "after": "", "call": "nobk_ppu_vector_copy", "return": true},
-  {"function": ["0020C684", "00227F50"], "after": "", "call": "nobk_ppu_matrix_copy", "return": true}
+  {"function": ["0020C684", "00227F50"], "after": "", "call": "nobk_ppu_matrix_copy", "return": true},
+  {"function": "0024DBA0", "after": "loc_0024E468:", "call": "nobk_afrika_sticks"},
+  {"function": "000F5F90", "after": "", "call": "nobk_afrika_turn"},
+  {"function": "000FAF80", "after": "", "call": "nobk_afrika_turn"},
+  {"function": "00184348", "after": "", "call": "nobk_afrika_menu"},
+  {"function": "001A3368", "after": "", "call": "nobk_afrika_finder"},
+  {"function": "001A07C0", "after": "", "call": "nobk_afrika_binoculars"}
 ]

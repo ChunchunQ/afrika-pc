@@ -31,7 +31,8 @@ from it yourself plays offline; for the online features use the build under Rele
 - NVIDIA DLSS, AMD FSR 1 and FSR 3 with frame generation, MSAA, anisotropic filtering, HDR output.
 - Light, shadows, glow and depth of field can be set while you play.
 - Every photograph you take is also saved in your Pictures folder, as large as the game draws it.
-- Xbox, PlayStation or keyboard pictures in the game's own menus. Controllers go through SDL 3, DualSense and DualShock 4 included.
+- Keyboard and mouse: the mouse turns the view by itself, on foot, in the jeep, through the camera and the binoculars, with its own speed.
+- Xbox, PlayStation or keyboard buttons in the game's own menus and in what people tell you. Controllers go through SDL 3, DualSense and DualShock 4 included.
 
 | | |
 |---|---|

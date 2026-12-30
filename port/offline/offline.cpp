@@ -215,13 +215,14 @@ std::string top() { return top_path().string(); }
 }  // namespace nobk::boot
 extern "C" long nobk_debug_pictures(void) { return nobk::boot::g_pictures; }      // afrika/meshes.cpp
 
-// The archive as it is read from the disc: the button pictures are put in here (afrika/buttons.cpp).
+// The archive as it is read from the disc: the button pictures and the names of the buttons are put in here (afrika/buttons.cpp, prompts.cpp).
 #include "../afrika/buttons.hpp"
+#include "../afrika/prompts.hpp"
 static const struct Install {
     Install() {
         g_nobk_after_read = [](const char *path, uint64_t at, uint8_t *p, size_t n) {
             const size_t l = path ? std::strlen(path) : 0;
-            if (l >= 5 && !_stricmp(path + l - 5, "a.arc")) afrika::buttons::after_read(at, p, n);
+            if (l >= 5 && !_stricmp(path + l - 5, "a.arc")) afrika::buttons::after_read(at, p, n), afrika::prompts::after_read(p, n);
         };
     }
 } install;
